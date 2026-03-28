@@ -1,0 +1,41 @@
+[DCA Strategy]
+source: Investopedia
+last_updated: 2025-01
+applicable_when: fear_greed < 40, price_down_7d > 10%
+risk_level: conservative, moderate
+content: Dollar Cost Averaging. Buy a fixed USD amount weekly regardless of price. Best used during prolonged fear periods when fundamentals remain intact. Do not try to time the bottom.
+
+[Buy The Dip]
+source: TradingView community
+last_updated: 2025-01
+applicable_when: rsi < 35, price_at_support, fear_greed < 30
+risk_level: moderate, aggressive
+content: Enter a position when price bounces off a known support level with RSI oversold. Confirm with volume spike. Set stop loss below support.
+
+[Swing Trading]
+source: Investopedia
+last_updated: 2025-01
+applicable_when: fear_greed 40-60, clear_support_resistance, neutral_macd
+risk_level: moderate, aggressive
+content: Buy near support, sell near resistance. Hold 3-14 days. Use RSI and MACD for entry/exit timing. Risk no more than 2% of portfolio per trade.
+
+[Take Profit - Extreme Greed]
+source: TradingView community
+last_updated: 2025-01
+applicable_when: fear_greed > 75, price_near_ATH
+risk_level: all
+content: Scale out 20-30% of position when Fear and Greed enters extreme greed zone. Do not exit entirely. Trail stop loss upward. Greed can persist longer than expected.
+
+[Stay Cash - Black Swan]
+source: Risk management best practices
+last_updated: 2025-01
+applicable_when: black_swan_news, extreme_fear < 15, macro_uncertainty
+risk_level: conservative
+content: When a confirmed negative catalyst exists such as exchange hack, regulatory ban, or macro crash, do not buy the dip. Wait for news to stabilize. Preserve capital. Re-enter only after 2-3 daily closes above key support.
+
+[HODL Long Term]
+source: Bitcoin whitepaper philosophy
+last_updated: 2025-01
+applicable_when: any_sentiment, strong_fundamentals, long_time_horizon
+risk_level: conservative
+content: Hold long term regardless of short term volatility. Suitable for investors with 2 year or longer horizon. Ignore daily noise. Dollar cost average on significant dips only.

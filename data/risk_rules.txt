@@ -1,0 +1,41 @@
+[Overleveraged Long Warning]
+source: Crypto risk management
+last_updated: 2025-01
+applicable_when: funding_rate > 0.02%, long_short_ratio > 2.0
+risk_level: all
+content: When funding rate exceeds 0.02% and long/short ratio above 2.0, market is overleveraged long. High probability of long squeeze. Reduce position size or avoid entry. Wait for funding to normalize below 0.01%.
+
+[Extreme Fear Entry Rule]
+source: Contrarian investing principles
+last_updated: 2025-01
+applicable_when: fear_greed < 20, no black swan confirmed
+risk_level: moderate, aggressive
+content: Extreme fear without fundamental catalyst is historically a buying opportunity. Use small initial position 3-5% portfolio. Scale in over 2-3 entries. Always set stop loss below key support.
+
+[Black Swan Protocol]
+source: Risk management best practices
+last_updated: 2025-01
+applicable_when: news_score < -70, major negative catalyst confirmed
+risk_level: all
+content: When confirmed black swan event such as exchange hack, regulatory ban, or major exploit, do not buy the dip immediately. Capital preservation is priority. Wait for 2-3 daily closes above key support before re-entering.
+
+[Position Sizing Rules]
+source: Professional trading risk management
+last_updated: 2025-01
+applicable_when: any signal
+risk_level: all
+content: Conservative profile max 5% per trade. Moderate profile max 10%. Aggressive profile max 15%. Never risk more than 2% of total portfolio on stop loss hit. Scale out at TP1 50%, trail stop for remainder.
+
+[Volatility Risk Assessment]
+source: Options market principles
+last_updated: 2025-01
+applicable_when: bb_squeeze, high_atr, pre_event
+risk_level: all
+content: During Bollinger Band squeeze, volatility breakout imminent but direction unknown. Reduce position size by 50%. Consider waiting for candle close above or below bands before entry.
+
+[Stop Loss Discipline]
+source: Professional trading psychology
+last_updated: 2025-01
+applicable_when: any_trade
+risk_level: all
+content: Always set stop loss before entering trade. ATR-based stop loss preferred over percentage. Never move stop loss further away from entry. Accept small loss to avoid catastrophic loss.
